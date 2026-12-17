@@ -1,38 +1,50 @@
 [
   {
-    "name": "Linen Everyday Shirt",
-    "category": "Casual",
-    "price": "PKR 3,200",
-    "image": "images/item1.jpg"
+    "id": 1,
+    "name": "Linen Relaxed Shirt",
+    "category": "Tops",
+    "price": 3200,
+    "image": "images/item1.jpg",
+    "description": "Breathable light linen shirt designed for everyday comfort."
   },
   {
-    "name": "Relaxed Cotton Trousers",
-    "category": "Casual",
-    "price": "PKR 3,800",
-    "image": "images/item2.jpg"
+    "id": 2,
+    "name": "Cotton Poplin Tunic",
+    "category": "Tops",
+    "price": 2950,
+    "image": "images/item2.jpg",
+    "description": "Crisp cotton tunic with a clean collar and relaxed fit."
   },
   {
-    "name": "Tailored Navy Blazer",
-    "category": "Formal",
-    "price": "PKR 8,500",
-    "image": "images/item3.jpg"
+    "id": 3,
+    "name": "Utility Field Jacket",
+    "category": "Outerwear",
+    "price": 5800,
+    "image": "images/item3.jpg",
+    "description": "Lightweight cotton-twill jacket with front patch pockets."
   },
   {
-    "name": "Classic Silk Midi Dress",
-    "category": "Formal",
-    "price": "PKR 7,200",
-    "image": "images/item4.jpg"
+    "id": 4,
+    "name": "Knit Zip Cardigan",
+    "category": "Outerwear",
+    "price": 4500,
+    "image": "images/item4.jpg",
+    "description": "Soft mid-weight knit cardigan for easy layering."
   },
   {
-    "name": "Minimalist Leather Tote",
+    "id": 5,
+    "name": "Canvas Everyday Tote",
     "category": "Accessories",
-    "price": "PKR 4,900",
-    "image": "images/item5.jpg"
+    "price": 2200,
+    "image": "images/item5.jpg",
+    "description": "Durable heavy canvas tote sized for daily essentials."
   },
   {
+    "id": 6,
     "name": "Woven Silk Scarf",
     "category": "Accessories",
-    "price": "PKR 2,100",
-    "image": "images/item6.jpg"
+    "price": 1850,
+    "image": "images/item6.jpg",
+    "description": "Lightweight printed scarf with a smooth finish."
   }
 ]
