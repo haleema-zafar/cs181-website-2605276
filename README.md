@@ -2,7 +2,7 @@
 
 - **Name:** Haleema Zafar
 - **Roll Number:** 2605276
-- **Section:** [BSCS-1A]
+- **Section:** BSCSev-A
 - **Live Site:** https://haleema-zafar.github.io/cs181-website-2605276/
 
 ## Topic & Description
