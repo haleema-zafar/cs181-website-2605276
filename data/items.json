@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Linen Everyday Shirt",
+    "category": "Casual",
+    "price": "PKR 3,200",
+    "image": "images/item1.jpg"
+  },
+  {
+    "name": "Relaxed Cotton Trousers",
+    "category": "Casual",
+    "price": "PKR 3,800",
+    "image": "images/item2.jpg"
+  },
+  {
+    "name": "Tailored Navy Blazer",
+    "category": "Formal",
+    "price": "PKR 8,500",
+    "image": "images/item3.jpg"
+  },
+  {
+    "name": "Classic Silk Midi Dress",
+    "category": "Formal",
+    "price": "PKR 7,200",
+    "image": "images/item4.jpg"
+  },
+  {
+    "name": "Minimalist Leather Tote",
+    "category": "Accessories",
+    "price": "PKR 4,900",
+    "image": "images/item5.jpg"
+  },
+  {
+    "name": "Woven Silk Scarf",
+    "category": "Accessories",
+    "price": "PKR 2,100",
+    "image": "images/item6.jpg"
+  }
+]

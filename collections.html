@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Studio | Collections</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Style Studio</a>
+      <button id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Our Collections</h1>
+      <p>Browse our latest pieces and filter by category or search by name.</p>
+
+      <div class="filter-bar">
+        <input type="text" id="search-input" placeholder="Search items..." aria-label="Search collections">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="Casual">Casual</button>
+          <button type="button" class="filter-btn" data-category="Formal">Formal</button>
+          <button type="button" class="filter-btn" data-category="Accessories">Accessories</button>
+        </div>
+      </div>
+
+      <div id="items-grid" class="grid"></div>
+      <p id="items-status" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Style Studio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
