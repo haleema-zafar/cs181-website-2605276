@@ -92,7 +92,7 @@ const renderItems = (items) => {
 const applyFilters = () => {
     const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
     const filtered = allItems.filter((item) => {
-        const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+        const matchesCategory = activeCategory === "all" || item.category === activeCategory;
         const matchesSearch = item.name.toLowerCase().includes(query);
         return matchesCategory && matchesSearch;
     });
