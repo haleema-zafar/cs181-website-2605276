@@ -20,13 +20,19 @@ Style Studio is a modern, responsive clothing and accessories brand website feat
 
 ## Browsers & Testing
 - Tested in Google Chrome and Microsoft Edge, including DevTools responsive device mode (360px mobile width and desktop).
-
-## Screenshots
-- **Desktop:** `![Desktop Screenshot](images/desktop-screenshot.png)`
-- **Mobile:** `![Mobile Screenshot](images/mobile-screenshot.png)`
-- **W3C Validator:** `![W3C Validator Result](images/w3c-validator.png)`
-
+  
 ## Credits
 - Fonts: Google Fonts (`Poppins`)
-- Images: Add your free image sources here (e.g., Unsplash / Pexels / Pixabay)
-- AI/Tools: Used AI assistance for code structure, CSS layout, and JavaScript logic refinement.
+- Images: Unsplash / Pexels
+- AI/Tools: Used for guidance and troubleshooting
+
+## Screenshots
+
+### Desktop View
+![Desktop Screenshot](images/desktop-screenshot.png)
+
+### Mobile View
+![Mobile Screenshot](images/mobile-screenshot.png)
+
+### W3C HTML Validator
+![W3C Validator Result](images/w3c-validator.png)
